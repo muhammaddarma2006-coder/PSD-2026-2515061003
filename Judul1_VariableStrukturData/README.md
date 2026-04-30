@@ -17,7 +17,7 @@ source code
 
 INPUT
 
-![image alt](<img width="574" height="160" alt="image" src="https://github.com/user-attachments/assets/72a43f01-1c4d-4ef1-9907-a19414d5ab9d" />)
+![image alt]([<img width="574" height="160" alt="image" src="https://github.com/user-attachments/assets/72a43f01-1c4d-4ef1-9907-a19414d5ab9d" />](https://github.com/muhammaddarma2006-coder/PSD-2026-2515061003/blob/d721bcf9393611b47bb4dfa8bdedddc3862a5bfd/Screenshot%20(2338).png))
 
 
 penjelasan :Bagian ini adalah fungsi def menu() yang bertugas sebagai antarmuka teks bagi pengguna. Fungsi ini menampilkan lima pilihan instruksi utama, mulai dari menampilkan informasi memori (address) hingga proses input dan tampilan daftar mahasiswa.
